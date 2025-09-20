@@ -1,4 +1,5 @@
 package com.example;
 
-public class ReportFactory {
+public interface ReportFactory {
+    com.example.Report createReport();
 }
